@@ -1,0 +1,3 @@
+dc85ca8a50cbb6e22b3d9c3eb4f1a843d36fdd5fb325ffd5e65d0ff4671178b0  Synkora-Controle-1.0.0.zip
+8aa3d4d445d4adbc5b149ada95fda72377d06d0221006d21cb2453009e5edc34  Synkora-HTML-1.0.0.zip
+0e0d4cbfd294f4680848f4ba180e95aa48fabb5f01ec93b9682440b5cb1ec49b  Synkora-Windows-1.0.0-Portatil.zip
