@@ -12,14 +12,14 @@ Junte até quatro pessoas para assistir a um filme, mostrar uma partida ou compa
 
 | Escolha | Como usar |
 | --- | --- |
-| [Windows x64 com atualizador](https://github.com/byteGusta/DuoPlay/releases/download/v1.0.0/Synkora-Windows.zip) | Extraia tudo em uma pasta permanente e abra **Abrir-Synkora.exe**. O programa verifica atualizações ao abrir. |
-| **[Extensão do navegador](https://github.com/byteGusta/DuoPlay/raw/refs/heads/main/downloads/Synkora-Controle-1.0.0.zip)** | Recomendada para transmitir e controlar uma guia. Também serve para assistir. Dispensa o executável. |
-| [HTML independente](https://github.com/byteGusta/DuoPlay/raw/refs/heads/main/downloads/Synkora-HTML-1.0.0.zip) | Extraia e abra Synkora.html no navegador do computador. |
-| [Windows x64 portátil](https://github.com/byteGusta/DuoPlay/raw/refs/heads/main/downloads/Synkora-Windows-1.0.0-Portatil.zip) | Extraia e abra Synkora.exe com o Microsoft Edge instalado. Atualização manual. |
+| [Windows x64 com atualizador](https://github.com/byteGusta/Synkora/releases/download/v1.0.0/Synkora-Windows.zip) | Extraia tudo em uma pasta permanente e abra **Abrir-Synkora.exe**. O programa verifica atualizações ao abrir. |
+| **[Extensão do navegador](https://github.com/byteGusta/Synkora/raw/refs/heads/main/downloads/Synkora-Controle-1.0.0.zip)** | Recomendada para transmitir e controlar uma guia. Também serve para assistir. Dispensa o executável. |
+| [HTML independente](https://github.com/byteGusta/Synkora/raw/refs/heads/main/downloads/Synkora-HTML-1.0.0.zip) | Extraia e abra Synkora.html no navegador do computador. |
+| [Windows x64 portátil](https://github.com/byteGusta/Synkora/raw/refs/heads/main/downloads/Synkora-Windows-1.0.0-Portatil.zip) | Extraia e abra Synkora.exe com o Microsoft Edge instalado. Atualização manual. |
 
 [Conferir os códigos SHA-256 dos downloads manuais](downloads/SHA256SUMS.txt) · [Licença do PeerJS](LICENSE-PeerJS.txt)
 
-A extensão, o HTML avulso e a versão portátil são atualizados manualmente. Se você já usa **Abrir-DuoPlay.exe** com o atualizador da byteGusta, abra o mesmo atalho para receber o Synkora. Gerenciar.cmd permite localizar os arquivos instalados pela opção 5. A assinatura do pacote é conferida pelo atualizador. O programa para Windows não tem assinatura Authenticode e pode gerar um aviso do SmartScreen. Distribuímos o Synkora neste repositório da byteGusta. O nome anterior, DuoPlay, permanece no endereço para manter o canal de atualização dos usuários antigos.
+A extensão, o HTML avulso e a versão portátil são atualizados manualmente. Gerenciar.cmd permite localizar os arquivos instalados pela opção 5. A assinatura do pacote é conferida pelo atualizador. O programa para Windows não tem assinatura Authenticode e pode gerar um aviso do SmartScreen. Distribuímos o Synkora neste repositório da byteGusta.
 
 ## Instalar a extensão
 
@@ -32,7 +32,7 @@ Para atualizar uma instalação manual, substitua os arquivos na mesma pasta e r
 
 ## Primeira sessão
 
-1. Escolha um apelido, clique em **Criar sala** e envie o código em particular para até três pessoas. Use o Synkora em todos os dispositivos. As salas do DuoPlay antigo são separadas.
+1. Escolha um apelido, clique em **Criar sala** e envie o código em particular para até três pessoas. Use o Synkora em todos os dispositivos.
 2. Confira o código pessoal de cada visitante antes de aceitar. Apelidos podem se repetir. Se o anfitrião sair, a sessão termina.
 3. Selecione **Transmitir guia do filme**, **Transmitir tela** ou **Abrir vídeo**. Para transmitir com áudio isolado, prefira uma guia com som. Cada espectador pode ajustar a qualidade. Com a sala cheia, comece em 720p a 30 FPS.
 4. Para compartilhar o controle de uma guia, quem transmite precisa abrir o Synkora pelo ícone da extensão nessa guia e marcar a autorização. Desmarque para revogar. Para arquivos de vídeo compatíveis abertos no app, o controle é compartilhado automaticamente.
