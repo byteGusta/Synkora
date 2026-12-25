@@ -19,7 +19,7 @@ Já estão na chamada? Uma pessoa digita `/synkora` no chat do canal de voz. At�
 3. Compare os cinco caracteres da página com a mensagem privada do bot. Confirme no Discord apenas se coincidirem. A primeira pessoa a confirmar hospeda a sala.
 4. Qualquer participante pode transmitir, um de cada vez. Para evitar eco, escolha uma guia com áudio quando o navegador oferecer essa opção.
 
-Use `/ajuda-synkora` para ver as instruções. Sair da chamada encerra seu acesso. Se o anfitrião sair ou usar `/encerrar-synkora`, a sessão termina para todos. A distribuição dos comandos para outros servidores está em implantação.
+Use `/ajuda-synkora` para ver as instruções. Sair da chamada encerra seu acesso. Se o anfitrião sair ou usar `/encerrar-synkora`, a sessão termina para todos. Os comandos são registrados globalmente para uso em servidores.
 
 **Pausa e reprodução** · Ao abrir um arquivo de vídeo compatível no Synkora, o grupo pode controlar a reprodução. Para controlar outra guia, só quem transmite precisa da extensão com suporte ao convite do Discord e deve autorizar o controle. A extensão 1.0.0 abaixo funciona em salas independentes. A edição para Discord ainda não está disponível nas lojas.
 
@@ -61,6 +61,8 @@ A coroa identifica o anfitrião, a tela rosa indica quem está transmitindo e o 
 Se o Synkora fez parte da sua noite, indique o app a um amigo. Quem quiser também pode contribuir por Pix em **Apoiar o Synkora**. Todas as funções estão disponíveis sem pagamento.
 
 ## Privacidade e permissões
+
+[Consultar a política de privacidade do Synkora](PRIVACIDADE.md)
 
 - **Discord.** O bot usa o nome de exibição, os IDs de usuário, servidor e canal e a presença na chamada para verificar a entrada. Convites e sessões ficam na memória do serviço. O bot não grava o histórico da sala na conta Synkora. Não encaminhe o convite.
 
