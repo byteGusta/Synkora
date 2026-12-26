@@ -8,42 +8,42 @@ Junte até quatro pessoas para assistir a um filme, mostrar uma partida ou compa
 
 **100% grátis, sem anúncios e sem assinatura.** Entre com um apelido ou crie uma conta para levar suas preferências a outro dispositivo.
 
-**[Abrir no navegador](https://p01--synkora--jm8c5jlt6pz6.code.run/) · [Adicionar ao Discord](https://discord.com/oauth2/authorize?client_id=1585781177086640190&scope=bot%20applications.commands&permissions=3072) · [Baixar para Windows](https://github.com/byteGusta/Synkora/releases/download/v1.0.0/Synkora-Windows.zip)**
+**[Abrir no navegador](https://p01--synkora--jm8c5jlt6pz6.code.run/) · [Adicionar ao Discord](https://discord.com/oauth2/authorize?client_id=1585781177086640190&scope=bot%20applications.commands&permissions=3072) · [Instalar extensão](https://chromewebstore.google.com/detail/synkora-%E2%80%A2-controle-da-sal/mfdnnboonaoiepljjcliegfbmmfhknpj?hl=pt-BR) · [Baixar para Windows](https://github.com/byteGusta/Synkora/releases/download/v1.0.0/Synkora-Windows.zip)**
 
 ## Uma sessão pelo Discord
 
 Já estão na chamada? Uma pessoa digita `/synkora` no chat do canal de voz. Até quatro participantes podem assistir juntos pelo navegador do computador, sem baixar o programa. A conversa por voz continua no Discord.
 
 1. Quem administra o servidor adiciona o bot pelo link acima. Ele precisa ver o canal e enviar mensagens.
-2. Cada pessoa clica em **Entrar** e abre o próprio convite privado. Ele vale por dois minutos e só funciona uma vez.
+2. Cada pessoa clica em **Entrar**. Para assistir, abra o convite privado. Para controlar uma guia como transmissor, copie o link sem abrir e siga as instruções abaixo. Ele vale por dois minutos e só funciona uma vez.
 3. Compare os cinco caracteres da página com a mensagem privada do bot. Confirme no Discord apenas se coincidirem. A primeira pessoa a confirmar hospeda a sala.
 4. Qualquer participante pode transmitir, um de cada vez. Para evitar eco, escolha uma guia com áudio quando o navegador oferecer essa opção.
 
 Use `/ajuda-synkora` para ver as instruções. Sair da chamada encerra seu acesso. Se o anfitrião sair ou usar `/encerrar-synkora`, a sessão termina para todos. Os comandos são registrados globalmente para uso em servidores.
 
-**Pausa e reprodução** · Ao abrir um arquivo de vídeo compatível no Synkora, o grupo pode controlar a reprodução. Para controlar outra guia, só quem transmite precisa da extensão com suporte ao convite do Discord e deve autorizar o controle. A extensão 1.0.0 abaixo funciona em salas independentes. A edição para Discord ainda não está disponível nas lojas.
+**Pausa e reprodução** · Ao abrir um arquivo de vídeo compatível no Synkora, o grupo pode controlar a reprodução. Para controlar outra guia, só quem transmite precisa da extensão com suporte ao convite do Discord e deve autorizar o controle. [Instale o Synkora • Controle da sala pela Chrome Web Store](https://chromewebstore.google.com/detail/synkora-%E2%80%A2-controle-da-sal/mfdnnboonaoiepljjcliegfbmmfhknpj?hl=pt-BR).
 
-## Downloads oficiais · versão 1.0.0
+## Downloads oficiais
 
 | Escolha | Como usar |
 | --- | --- |
 | [Windows x64 com atualizador](https://github.com/byteGusta/Synkora/releases/download/v1.0.0/Synkora-Windows.zip) | Extraia tudo em uma pasta permanente e abra **Abrir-Synkora.exe**. O programa verifica atualizações ao abrir. |
-| **[Extensão do navegador](https://github.com/byteGusta/Synkora/raw/refs/heads/main/downloads/Synkora-Controle-1.0.0.zip)** | Recomendada para transmitir e controlar uma guia. Também serve para assistir. Dispensa o executável. |
+| **[Extensão oficial na Chrome Web Store](https://chromewebstore.google.com/detail/synkora-%E2%80%A2-controle-da-sal/mfdnnboonaoiepljjcliegfbmmfhknpj?hl=pt-BR)** | Para salas independentes e convites do Discord. Dispensa o executável e a instalação manual. |
 | [HTML independente](https://github.com/byteGusta/Synkora/raw/refs/heads/main/downloads/Synkora-HTML-1.0.0.zip) | Extraia e abra Synkora.html no navegador do computador. |
 | [Windows x64 portátil](https://github.com/byteGusta/Synkora/raw/refs/heads/main/downloads/Synkora-Windows-1.0.0-Portatil.zip) | Extraia e abra Synkora.exe com o Microsoft Edge instalado. Atualização manual. |
 
 [Conferir os códigos SHA-256 dos downloads manuais](downloads/SHA256SUMS.txt) · [Licença do PeerJS](LICENSE-PeerJS.txt)
 
-A extensão, o HTML avulso e a versão portátil são atualizados manualmente. Gerenciar.cmd permite localizar os arquivos instalados pela opção 5. A assinatura do pacote é conferida pelo atualizador. O programa para Windows não tem assinatura Authenticode e pode gerar um aviso do SmartScreen. Distribuímos o Synkora neste repositório da byteGusta.
+A extensão antiga instalada por ZIP, o HTML avulso e a versão portátil são atualizados manualmente. Gerenciar.cmd permite localizar os arquivos instalados pela opção 5. A assinatura do pacote é conferida pelo atualizador. O programa para Windows não tem assinatura Authenticode e pode gerar um aviso do SmartScreen. Distribuímos o Synkora neste repositório da byteGusta.
 
-## Instalar a extensão
+## Instalar a extensão e liberar o controle pelo Discord
 
-1. Extraia o ZIP em uma pasta permanente.
-2. Abra a página de extensões do navegador. No Opera GX, digite `opera://extensions` na barra de endereço. No Chrome, use `chrome://extensions`. No Edge, use `edge://extensions`.
-3. Ative o modo do desenvolvedor e escolha a opção de carregar uma extensão sem compactação. Selecione a pasta **Synkora-Controle** que contém o arquivo manifest.json.
-4. Abra o vídeo e clique no ícone do Synkora nessa guia. Quem vai assistir pode abrir a extensão a partir de uma página comum.
+1. Abra a [Chrome Web Store](https://chromewebstore.google.com/detail/synkora-%E2%80%A2-controle-da-sal/mfdnnboonaoiepljjcliegfbmmfhknpj?hl=pt-BR) no computador, escolha **Usar no Chrome** e confirme a instalação. Se você usava a versão manual, desative a cópia antiga. Fixe o ícone do Synkora na barra de extensões.
+2. Abra a guia do vídeo e clique no ícone do Synkora. Na chamada do Discord, clique em **Entrar** no painel do bot e copie o endereço do botão **Abrir Synkora** sem abrir o link.
+3. Na extensão, escolha **Entrar pelo Discord**, cole o convite e confirme os cinco caracteres no Discord. Se o convite expirou ou já foi usado, peça outro.
+4. Clique em **Transmitir guia do filme** e marque **Autorizar a sala a controlar**. Desmarque a opção quando quiser revogar o controle.
 
-Para atualizar uma instalação manual, substitua os arquivos na mesma pasta e recarregue a extensão na página de extensões. Desative cópias antigas.
+Quem só assiste pode usar o navegador sem instalar nada. Se estiver usando outro navegador compatível com extensões do Chrome, confira se ele oferece a instalação pela loja. A captura da guia e do áudio pode variar.
 
 ## Primeira sessão
 
